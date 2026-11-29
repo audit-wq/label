@@ -9158,5 +9158,29 @@
 "name": "BREAK LIGHT TRAILER 24W",
 "price": "150",
 "sku": "1256"
+},
+"1444585000002564215": {
+"ar": "غطاء وسادة الحزام",
+"cat": "Accessories",
+"lmt": "2026-11-29T08:19:50+0300",
+"name": "BELT PAD COVER",
+"price": "35",
+"sku": "1254"
+},
+"1444585000002564255": {
+"ar": "حامل الهاتف المحمول نوع الشاشة",
+"cat": "MOBILE ACCESSORIES",
+"lmt": "2026-11-29T08:25:16+0300",
+"name": "MOBILE HOLDER SCREENFIT TYPE",
+"price": "85",
+"sku": "1255"
+},
+"1444585000002583003": {
+"ar": "محرك زيت HP Cruise Premium 4LTR",
+"cat": "OIL ITEMS",
+"lmt": "2026-11-29T08:56:16+0300",
+"name": "ENGINE OIL HP CRUISE PREMIUM 4LTR",
+"price": "70",
+"sku": "1257"
 }
 }
