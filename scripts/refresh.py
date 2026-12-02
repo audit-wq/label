@@ -17,6 +17,7 @@ CACHE = os.path.join(ROOT, "data", "items.json")
 TEMPLATE = os.path.join(ROOT, "scripts", "template.html")
 OUT = os.path.join(ROOT, "index.html")
 DATA = os.path.join(ROOT, "items-data.json")
+ARABIC = re.compile("[\u0600-\u06FF]")
 BIDI = dict.fromkeys(map(ord, "‎‏‪‫‬‭‮⁦⁧⁨⁩"))
 
 
@@ -70,20 +71,30 @@ def main():
     if len(items) < 100:
         sys.exit("Only %d items returned - not updating the page." % len(items))
 
+    # Zoho does not always change last_modified_time when only the Arabic name is edited, so besides
+    # new/changed items we also re-read (a) every item whose Arabic is empty or has no Arabic letters and
+    # (b) a rolling batch of the items checked longest ago, so every Arabic name is re-checked regularly.
+    ROLLING = int(os.environ.get("ROLLING_RECHECK", "120"))
+    run_no = int(time.time())
+    oldest = sorted((v.get("checked", 0), k) for k, v in cache.items())
+    recheck = set(k for _, k in oldest[:ROLLING])
+
     new_cache, fetched, missing_ar = {}, 0, []
     for it in items:
         iid, lmt = it["item_id"], it.get("last_modified_time", "")
         old = cache.get(iid)
         rec = {"sku": (it.get("sku") or "").strip(), "name": (it.get("name") or "").strip(),
                "price": price(it.get("rate")), "cat": (it.get("category_name") or "").strip(), "lmt": lmt}
-        if old and (old.get("lmt") == lmt or old.get("lmt") == "") and old.get("ar"):
-            rec["ar"] = old["ar"]          # unchanged (or first run after seeding): keep the known Arabic
+        keep = (old and (old.get("lmt") == lmt or old.get("lmt") == "") and old.get("ar")
+                and ARABIC.search(old["ar"]) and iid not in recheck)
+        if keep:
+            rec["ar"], rec["checked"] = old["ar"], old.get("checked", 0)
         else:
             d = http("%s/items/%s?organization_id=%s" % (API, iid, ORG), headers=hdr).get("item", {})
-            rec["ar"] = arabic(d.get("name_sec_lang"))
+            rec["ar"], rec["checked"] = arabic(d.get("name_sec_lang")), run_no
             fetched += 1
             time.sleep(0.7)               # stay well under Zoho's per-minute API limit
-        if not rec["ar"]:
+        if not ARABIC.search(rec["ar"]):
             missing_ar.append(rec["sku"] or rec["name"])
         new_cache[iid] = rec
 
