@@ -68,13 +68,14 @@ def main():
         if not r.get("page_context", {}).get("has_more_page"):
             break
         page += 1
+        time.sleep(2.4)
     if len(items) < 100:
         sys.exit("Only %d items returned - not updating the page." % len(items))
 
     # Zoho does not always change last_modified_time when only the Arabic name is edited, so besides
     # new/changed items we also re-read (a) every item whose Arabic is empty or has no Arabic letters and
     # (b) a rolling batch of the items checked longest ago, so every Arabic name is re-checked regularly.
-    ROLLING = int(os.environ.get("ROLLING_RECHECK", "120"))
+    ROLLING = int(os.environ.get("ROLLING_RECHECK", "30"))
     run_no = int(time.time())
     oldest = sorted((v.get("checked", 0), k) for k, v in cache.items())
     recheck = set(k for _, k in oldest[:ROLLING])
@@ -93,7 +94,7 @@ def main():
             d = http("%s/items/%s?organization_id=%s" % (API, iid, ORG), headers=hdr).get("item", {})
             rec["ar"], rec["checked"] = arabic(d.get("name_sec_lang")), run_no
             fetched += 1
-            time.sleep(0.7)               # stay well under Zoho's per-minute API limit
+            time.sleep(2.4)               # stay under Zoho's 30 calls/minute limit
         if not ARABIC.search(rec["ar"]):
             missing_ar.append(rec["sku"] or rec["name"])
         new_cache[iid] = rec
