@@ -1,6 +1,9 @@
 name: Refresh labels
 
 on:
+  push:                      # pushing .github/refresh-now also starts a refresh
+    branches: [main]
+    paths: [".github/refresh-now"]
   workflow_dispatch:          # "Run workflow" button (works from a phone browser or the GitHub app)
   schedule:
     - cron: "17 21 * * *"     # every night at 00:17 Qatar time (21:17 UTC)
