@@ -947,7 +947,7 @@
 "1444585000000154148": {
 "ar": "نقطة الفرامل السائلة 3 250 مل",
 "cat": "Accessories",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-12-17T09:43:50+0300",
 "name": "BRAKE FLUID  DOT 3 250ML",
 "price": "8",
@@ -7317,11 +7317,11 @@
 "sku": "0791"
 },
 "1444585000000459029": {
-"ar": "بطارية انتارا 48-7 MF",
+"ar": "بطارية أنطارا 48-7 MF 74AH",
 "cat": "BATTERY",
-"checked": 1798439909,
-"lmt": "2026-10-22T16:52:14+0300",
-"name": "BATTERY ANTARA 48-7 MF",
+"checked": 1798855193,
+"lmt": "2027-01-01T09:58:23+0300",
+"name": "BATTERY ANTARA 48-7 MF 74AH",
 "price": "480",
 "sku": "0792"
 },
@@ -8345,7 +8345,7 @@
 "1444585000001177001": {
 "ar": "عنصر سيارة وهمية",
 "cat": "",
-"checked": 1798101636,
+"checked": 1798855193,
 "lmt": "2026-10-25T13:29:35+0300",
 "name": "Dummy Car Item",
 "price": "25",
@@ -8354,7 +8354,7 @@
 "1444585000001177018": {
 "ar": "غسيل سيارة لاندكروزر",
 "cat": "",
-"checked": 1798101636,
+"checked": 1798855193,
 "lmt": "2026-10-25T13:50:16+0300",
 "name": "car wash land cruiser",
 "price": "25",
@@ -8363,7 +8363,7 @@
 "1444585000001177293": {
 "ar": "حامل جوال ادموس AM-301",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-31T12:13:05+0300",
 "name": "MOBILE HOLDER ADMOS AM-301",
 "price": "65",
@@ -8372,7 +8372,7 @@
 "1444585000001177311": {
 "ar": "محول USB ادموس AM8004",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-08T11:09:12+0300",
 "name": "USB ADAPTOR ADMOS AM8004",
 "price": "45",
@@ -8381,7 +8381,7 @@
 "1444585000001177329": {
 "ar": "شاحن جوال لاسلكي ادموس AM826",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-25T22:22:15+0300",
 "name": "MOBILE CHARGER WIRELESS ADMOS AM826",
 "price": "110",
@@ -8390,7 +8390,7 @@
 "1444585000001177347": {
 "ar": "منفاخ تواير ادموس AY525",
 "cat": "UNIVERSAL",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-25T22:22:15+0300",
 "name": "TIRE INFLATOR ADMOS AY525",
 "price": "230",
@@ -8399,7 +8399,7 @@
 "1444585000001177365": {
 "ar": "حامل جوال مغناطيسي ادموس AMH-773",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-08T14:31:12+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AMH-773",
 "price": "55",
@@ -8408,7 +8408,7 @@
 "1444585000001177383": {
 "ar": "شاحن جوال لاسلكي ادموس APMAG15",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-30T19:44:03+0300",
 "name": "MOBILE CHARGER WIRELESS ADMOS APMAG15",
 "price": "95",
@@ -8417,7 +8417,7 @@
 "1444585000001177401": {
 "ar": "حامل جوال مغناطيسي ادموس AM-314",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-04T08:57:18+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AM-314",
 "price": "45",
@@ -8426,7 +8426,7 @@
 "1444585000001177419": {
 "ar": "حامل جوال مغناطيسي ادموس AM-304",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-01T06:02:21+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AM-304",
 "price": "35",
@@ -8435,7 +8435,7 @@
 "1444585000001177437": {
 "ar": "حامل جوال مغناطيسي ادموس AM-305",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-10T12:31:14+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AM-305",
 "price": "55",
@@ -8444,7 +8444,7 @@
 "1444585000001177455": {
 "ar": "حامل جوال مغناطيسي ادموس AM-311",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-01T14:00:48+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AM-311",
 "price": "40",
@@ -8453,7 +8453,7 @@
 "1444585000001177473": {
 "ar": "حامل جوال مغناطيسي ادموس AMH-770",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-10T12:31:14+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AMH-770",
 "price": "55",
@@ -8462,7 +8462,7 @@
 "1444585000001177491": {
 "ar": "حامل جوال مغناطيسي ادموس AMH-777",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-02T20:37:23+0300",
 "name": "MOBILE HOLDER MAGNET ADMOS AMH-777",
 "price": "65",
@@ -8471,7 +8471,7 @@
 "1444585000001177509": {
 "ar": "شاحن جوال ادموس AM-842PD",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-28T23:56:03+0300",
 "name": "MOBILE CHARGER ADMOS AM-842PD",
 "price": "110",
@@ -8480,7 +8480,7 @@
 "1444585000001177527": {
 "ar": "معطر سيارة ادموس AY514",
 "cat": "AIR FRESHENER",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-25T22:22:15+0300",
 "name": "CAR FRAGRANCE ADMOD AY514",
 "price": "90",
@@ -8489,7 +8489,7 @@
 "1444585000001191231": {
 "ar": "تلبيسة مقاعد اف جي كروزر لون أسود",
 "cat": "SEAT COVER",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T10:07:28+0300",
 "name": "SEATCOVER FJCRUISER BLACK",
 "price": "550",
@@ -8498,7 +8498,7 @@
 "1444585000001191584": {
 "ar": "عينة جديدة",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T15:22:12+0300",
 "name": "new sample",
 "price": "25",
@@ -8507,7 +8507,7 @@
 "1444585000001191733": {
 "ar": "عينة لـ BC",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T15:30:02+0300",
 "name": "sample for bc",
 "price": "90",
@@ -8516,7 +8516,7 @@
 "1444585000001191750": {
 "ar": "كير بلس",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T15:44:52+0300",
 "name": "CAREPLUS",
 "price": "30",
@@ -8525,7 +8525,7 @@
 "1444585000001191767": {
 "ar": "اختبار Lexus",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T16:08:41+0300",
 "name": "LEXUS TESTER",
 "price": "200",
@@ -8534,7 +8534,7 @@
 "1444585000001191784": {
 "ar": "عينة كروزر LANR",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-10T20:29:34+0300",
 "name": "LANR CRUISER SAMPLE",
 "price": "500",
@@ -8543,7 +8543,7 @@
 "1444585000001191859": {
 "ar": "الطابق مات LC2022 7DBEIGE",
 "cat": "FLOOR MAT",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-07T12:53:36+0300",
 "name": "FLOOR MAT LC2022 7DBEIGE",
 "price": "600",
@@ -8552,7 +8552,7 @@
 "1444585000001191915": {
 "ar": "مودولاتور FM المشرف AFM01",
 "cat": "ELECTRONIC GOODS",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T21:49:15+0300",
 "name": "FM MODULATOR ADMOS AFM01",
 "price": "65",
@@ -8561,7 +8561,7 @@
 "1444585000001192001": {
 "ar": "نموذج البند",
 "cat": "",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-26T12:39:35+0300",
 "name": "SAMPLE ITEM",
 "price": "0",
@@ -8579,7 +8579,7 @@
 "1444585000001244002": {
 "ar": "مقعد LC2022 DLXBGE",
 "cat": "SEAT COVER",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-28T11:34:30+0300",
 "name": "SEATCOVER LC2022 DLXBGE",
 "price": "650",
@@ -8588,7 +8588,7 @@
 "1444585000001258131": {
 "ar": "سيارة غطاء الجسم دورية",
 "cat": "Accessories",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-10-28T19:48:19+0300",
 "name": "CAR BODY COVER PATROL",
 "price": "240",
@@ -8597,7 +8597,7 @@
 "1444585000001258186": {
 "ar": "كولانت بريستون الأخضر 4LTR",
 "cat": "ADDITIVE",
-"checked": 1798103653,
+"checked": 1798855193,
 "lmt": "2026-11-09T21:32:44+0300",
 "name": "COOLANT PRESTONE GREEN 4LTR",
 "price": "55",
@@ -10100,7 +10100,7 @@
 "1444585000002437340": {
 "ar": "LED بار كبير",
 "cat": "Accessories",
-"checked": 1798101636,
+"checked": 1798855193,
 "lmt": "2026-12-24T11:39:32+0300",
 "name": "LED BAR BIG",
 "price": "200",
@@ -10523,7 +10523,7 @@
 "1444585000002756002": {
 "ar": "",
 "cat": "BATTERY",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-03T13:42:32+0300",
 "name": "BATTERY VARTA 80AH AGM",
 "price": "1050",
@@ -10586,7 +10586,7 @@
 "1444585000002836018": {
 "ar": "",
 "cat": "BATTERY",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-05T13:16:29+0300",
 "name": "BATTERY VARTA 105AH AGM",
 "price": "1350",
@@ -10649,7 +10649,7 @@
 "1444585000002915147": {
 "ar": "",
 "cat": "LED",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-09T14:17:32+0300",
 "name": "HEAD LIGHT LED M8 PRO H4",
 "price": "220",
@@ -10685,7 +10685,7 @@
 "1444585000002915222": {
 "ar": "",
 "cat": "BULB",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-09T14:29:24+0300",
 "name": "BULB FEEMA H4",
 "price": "35",
@@ -10730,7 +10730,7 @@
 "1444585000002969177": {
 "ar": "",
 "cat": "MOBILE ACCESSORIES",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-10T13:32:45+0300",
 "name": "USB ADAPTOR Qbest  QB-15PD",
 "price": "35",
@@ -10838,7 +10838,7 @@
 "1444585000003131043": {
 "ar": "",
 "cat": "LUBRICANTS",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-16T19:31:01+0300",
 "name": "ATF ACDELCO 1LTR",
 "price": "28",
@@ -11216,7 +11216,7 @@
 "1444585000003424372": {
 "ar": "",
 "cat": "FITTINGS",
-"checked": 1798768540,
+"checked": 1798855193,
 "lmt": "2026-12-24T17:16:29+0300",
 "name": "SIDE STEP LC 1998-2007",
 "price": "800",
